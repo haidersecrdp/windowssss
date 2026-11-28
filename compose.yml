@@ -3,7 +3,7 @@ services:
     image: dockur/windows
     container_name: windows
     environment:
-      VERSION: "11"
+      VERSION: "https://download.cutefish.org/iso/nightly/cutefish-1.0-nightly-20261128-1557-amd64.iso"
       RAM_SIZE: "12G"
       CPU_CORES: "4"
       USERNAME: "Haiderrdp"
