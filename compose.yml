@@ -3,11 +3,9 @@ services:
     image: dockur/windows
     container_name: windows
     environment:
-      VERSION: "11"
+      VERSION: "https://yer.dl.sourceforge.net/project/capivaos/android-17/lineage-pc-microg-20261213-1828.iso?viasf=1&fid=d5fbeb139be0a2ac&e=1797321926&st=se_ALFca3uVTWGqHreL84w"
       RAM_SIZE: "12G"
       CPU_CORES: "4"
-      USERNAME: "Haiderrdp"
-      PASSWORD: "Haiderrdp"
     devices:
       - /dev/kvm
       - /dev/net/tun
